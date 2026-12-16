@@ -47,6 +47,4 @@ The Week and Session folder names below match the bootcamp materials folder.
 
 6. In VS Code, select the `.venv` Python interpreter and choose it as the kernel when opening a notebook.
 
-## Session 8 Capstone Project submission
-
 Only include data you have permission to share. Do not commit credentials, private member information, or other confidential data; Pull Requests and merged content in this public repository are visible to everyone.
