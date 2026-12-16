@@ -4,6 +4,6 @@ __pycache__/
 *.log
 .DS_Store
 Thumbs.db
-Archive/
-Session 5/nse_analysis_*.csv
-Session 5/unga_raw_*.csv
+**/Archive/
+**/nse_analysis_*.csv
+**/unga_raw_*.csv
