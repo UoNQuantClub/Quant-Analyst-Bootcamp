@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.ipynb_checkpoints/
+*.log
+.DS_Store
+Thumbs.db
+Archive/
+Session 5/nse_analysis_*.csv
+Session 5/unga_raw_*.csv
