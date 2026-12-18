@@ -1,4 +1,4 @@
-# UoN Quant Club Quant Finance Bootcamp
+# UoN Quant Club Quant Analyst Bootcamp
 
 A four-week, eight-session introduction to quantitative finance: Foundations, Kenyan and global market data, Python programming and visual control, research and risk. These materials support learning and reproducible analysis; they are not investment advice.
 
