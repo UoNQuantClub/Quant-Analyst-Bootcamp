@@ -17,6 +17,7 @@ The Week and Session folder names below match the bootcamp materials folder.
 | Week 2 - Session 4: Version Control and Trading Rules | [Session 4 folder](<Week 2/4. Session 4 - Version Control and Trading Rules/>) |
 | Week 2 reference | [Week 2 reference](<Week 2/Week2_Reference.pdf>) |
 | Week 3 - Session 5: Testable Hypotheses and Return Statistics | [Session 5 folder](<Week 3/5. Session 5 - Testable Hypotheses and Return Statistics/>) |
+| Week 3 - Session 6: Backtesting Traps and Overfitting | [Session 6 folder](<Week 3/6. Session 6 - Backtesting Traps and Overfitting/>) |
 | Week 3 reference | [Week 3 reference](<Week 3/Week3_Reference.pdf>) |
 
 ## Set up VS Code and Python
